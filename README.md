@@ -5,6 +5,11 @@
 📄 **نسخهٔ تعاملی و قابل چاپ تک‌فایلی (بدون نیاز به اینترنت):**
 * 🇮🇷 **[Logic-Circuits-Persian-OneRead.html](./Logic-Circuits-Persian-OneRead.html)** — راهنمای کامل راست‌به‌چپ همراه با آزمایشگاه‌های تعاملی (مبدل مبنا، جدول کارنو و PI/EPI، شبیه‌ساز هازارد زمانی، و فلیپ‌فلاپ‌ها)
 
+<p align="center">
+  <img src="assets/logic-gates-overview.png" alt="نمادهای گیت‌های منطقی" width="760"><br>
+  <sub>نمادهای استاندارد گیت‌های منطقی — آجرهای ساخت هر مدار دیجیتال</sub>
+</p>
+
 ---
 
 ## 🗺️ از کجا شروع کنیم؟
@@ -33,6 +38,27 @@
 | ۰۹ | شب امتحان، همهٔ فرمول‌ها و دام‌ها کجا جمع شده‌اند؟ | **برگهٔ فرمول و دام‌های امتحانی** | [09-formula-sheet.md](./topics/09-formula-sheet.md) | ۱۲′ |
 
 > **نکتهٔ طلایی:** وقتی فصل ۱ تا ۵ را بفهمی، می‌فهمی **ALU (واحد محاسبه و منطق)** در CPU چطور کار می‌کند؛ و وقتی فصل ۶ تا ۸ را بفهمی، می‌فهمی **حافظه، ثبات‌ها و واحد کنترل (Control Unit)** چطور ساخته می‌شوند.
+
+---
+
+## 🖼️ نمای تصویری ۸ فصل — هر فصل در یک تصویر
+
+<table>
+<tr>
+<td align="center" valign="bottom" width="25%"><a href="./topics/01-number-systems-and-codes.md"><img src="assets/ones-vs-twos-complement.svg" height="130" alt="۰۱ · اعداد و کدها"></a><br><sub><b>۰۱ · اعداد و کدها</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./topics/02-boolean-algebra-and-gates.md"><img src="assets/logic-gates-overview.png" height="130" alt="۰۲ · گیت‌ها و جبر بول"></a><br><sub><b>۰۲ · گیت‌ها و جبر بول</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./topics/03-pi-epi-and-quine-mccluskey.md"><img src="assets/kmap-4var-groups.png" height="130" alt="۰۳ · کارنو، PI و EPI"></a><br><sub><b>۰۳ · کارنو، PI و EPI</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./topics/04-timing-diagrams-and-hazards.md"><img src="assets/propagation-delay-timing.svg" height="130" alt="۰۴ · هازارد و زمان‌بندی"></a><br><sub><b>۰۴ · هازارد و زمان‌بندی</b></sub></td>
+</tr>
+<tr>
+<td align="center" valign="bottom" width="25%"><a href="./topics/05-combinational-circuits.md"><img src="assets/full-adder.svg" height="130" alt="۰۵ · مدارهای ترکیبی"></a><br><sub><b>۰۵ · مدارهای ترکیبی</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./topics/06-flip-flops-and-sequential-analysis.md"><img src="assets/d-flip-flop-edge-triggered.svg" height="130" alt="۰۶ · فلیپ‌فلاپ‌ها"></a><br><sub><b>۰۶ · فلیپ‌فلاپ‌ها</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./topics/07-sequential-design-registers-counters.md"><img src="assets/synchronous-counter.svg" height="130" alt="۰۷ · ثبات و شمارنده"></a><br><sub><b>۰۷ · ثبات و شمارنده</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./topics/08-state-reduction.md"><img src="assets/turnstile-fsm.svg" height="130" alt="۰۸ · کاهش حالات"></a><br><sub><b>۰۸ · کاهش حالات</b></sub></td>
+</tr>
+</table>
+
+<sub>روی هر تصویر بزن تا مستقیم وارد همان درس شوی.</sub>
 
 ---
 
@@ -117,3 +143,7 @@
 ---
 
 [نحوهٔ مطالعه](./how-to-read.md) · [نقشهٔ راه](./roadmap.md) · [واژه‌نامه](./glossary.md) · [فهرست درس‌ها](./topics/README.md)
+
+---
+
+<sub>🖼️ تصاویر از [ویکی‌مدیا کامنز](https://commons.wikimedia.org/) با مجوز آزاد هستند — جزئیات در [assets/CREDITS.md](./assets/CREDITS.md).</sub>

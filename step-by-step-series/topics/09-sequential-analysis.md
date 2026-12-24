@@ -45,6 +45,22 @@
 
 ### ۲) Moore در برابر Mealy
 
+<table align="center"><tr>
+<td align="center" valign="bottom">
+
+<img src="../../assets/mealy-machine.svg" alt="نمودار حالت ماشین میلی: خروجی روی پیکان نوشته می‌شود (ورودی / خروجی)" width="300"><br>
+<sub>نمودار حالت ماشین میلی: خروجی روی پیکان نوشته می‌شود (ورودی / خروجی)</sub>
+
+</td>
+<td align="center" valign="bottom">
+
+<img src="../../assets/moore-machine.svg" alt="نمودار حالت ماشین مور: خروجی داخل خودِ حالت است (مثلاً A/0)" width="300"><br>
+<sub>نمودار حالت ماشین مور: خروجی داخل خودِ حالت است (مثلاً A/0)</sub>
+
+</td>
+</tr></table>
+
+
 | ویژگی | **Moore** | **Mealy** |
 | --- | --- | --- |
 | وابستگی خروجی | فقط **حالت** | **حالت + ورودی** |

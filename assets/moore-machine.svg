@@ -1,0 +1,49 @@
+<svg width="212mm" height="172mm" version="1.1" viewBox="0 0 212 172" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <rect width="212" height="172" fill="#fff"/>
+ <g font-family="Times" font-size="9px" text-anchor="middle">
+ <g id="c">
+  <g fill="none" stroke="#000">
+   <circle cx="23" cy="37" r="20"/>
+   <circle cx="102" cy="37" r="20"/>
+   <circle cx="181" cy="37" r="20"/>
+  </g>
+  <g id="e">
+   <path d="m37 22c14-15 33-17 50-1" fill="none" stroke="#00f" stroke-width=".5"/>
+   <path d="m83 20 5 2-2-5v3" fill="#00f"/>
+   <text x="63" y="7">1</text>
+  </g>
+  <use transform="translate(79)" xlink:href="#e"/>
+  <path d="m206 33-5 2 2-5v3" fill="#00f"/>
+  <path d="m194 22c4-28 21 3 8 12" fill="none" stroke="#00f" stroke-width=".5"/>
+  <text x="209" y="24">1</text>
+ </g>
+ <use transform="translate(0 53)" xlink:href="#c"/>
+ <use transform="translate(0 106)" xlink:href="#c"/>
+ <g id="d">
+  <g id="b">
+   <path d="m11 53c-2 10 12 4 12 14" fill="none" stroke="#00f" stroke-width=".5"/>
+   <text x="15" y="67">0</text>
+   <path d="m21 65 2 5 2-5-2 2" fill="#00f"/>
+  </g>
+  <use transform="translate(79)" xlink:href="#b"/>
+  <use transform="translate(158)" xlink:href="#b"/>
+ </g>
+ <use transform="translate(0 53)" xlink:href="#d"/>
+ <g id="a">
+  <path d="m21 168 2-5 2 5-2-2" fill="#00f"/>
+  <path d="m7 155c2 17 17 19 16 10" fill="none" stroke="#00f" stroke-width=".5"/>
+  <text x="7" y="169">0</text>
+ </g>
+ <use transform="translate(79)" xlink:href="#a"/>
+ <use transform="translate(158)" xlink:href="#a"/>
+  <text x="22" y="39">A/0</text>
+  <text x="102" y="39">B/0</text>
+  <text x="180" y="39">C/0</text>
+  <text x="22" y="92">D/0</text>
+  <text x="101" y="92">E/0</text>
+  <text x="180" y="92">F/0</text>
+  <text x="22" y="146">G/0</text>
+  <text x="101" y="146">H/0</text>
+  <text x="180" y="145">I/0</text>
+ </g>
+</svg>

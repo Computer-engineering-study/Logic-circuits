@@ -35,6 +35,22 @@
 
 ### ۲) جمع‌کننده‌ها
 
+<table align="center"><tr>
+<td align="center" valign="bottom">
+
+<img src="../../assets/half-adder.svg" alt="نیم‌جمع‌کننده: S = A ⊕ B و C = A · B" width="300"><br>
+<sub>نیم‌جمع‌کننده: S = A ⊕ B و C = A · B</sub>
+
+</td>
+<td align="center" valign="bottom">
+
+<img src="../../assets/full-adder.svg" alt="تمام‌جمع‌کننده با دو XOR و منطق نقلی (A, B, Cin → S, Cout)" width="300"><br>
+<sub>تمام‌جمع‌کننده با دو XOR و منطق نقلی (A, B, C<sub>in</sub> → S, C<sub>out</sub>)</sub>
+
+</td>
+</tr></table>
+
+
 **نیم‌جمع‌کننده (Half Adder)**: دو بیت را جمع می‌کند.
 
 | A | B | Sum | Carry |
@@ -77,6 +93,14 @@ Cout = AB + Cin(A ⊕ B)        = Σm(3,5,6,7)  (= AB + AC + BC، تابع اک�
 
 **جمع‌کنندهٔ n بیتی موج‌گونه (Ripple Carry):** FAها پشت هم؛ `Cout` هر کدام به `Cin` بعدی.
 
+<div align="center">
+
+<img src="../../assets/ripple-carry-adder-4bit.svg" alt="جمع‌کنندهٔ ۴ بیتی زنجیره‌ای (Ripple-Carry): نقلی از هر طبقه به طبقهٔ بعد می‌رود" width="500"><br>
+<sub>جمع‌کنندهٔ ۴ بیتی زنجیره‌ای (Ripple-Carry): نقلی از هر طبقه به طبقهٔ بعد می‌رود</sub>
+
+</div>
+
+
 ```
  A3 B3     A2 B2     A1 B1     A0 B0
   │  │      │  │      │  │      │  │
@@ -88,6 +112,14 @@ Cout = AB + Cin(A ⊕ B)        = Σm(3,5,6,7)  (= AB + AC + BC، تابع اک�
 - ✅ ساده · ❌ **کند**: carry باید در همهٔ طبقه‌ها «موج» بزند. تأخیر ≈ `n × (تأخیر carry یک FA)`.
 
 **جمع‌کنندهٔ Carry-Lookahead (CLA):** carryها را **موازی** حساب می‌کنیم.
+
+<div align="center">
+
+<img src="../../assets/carry-lookahead-adder-4bit.svg" alt="جمع‌کنندهٔ ۴ بیتی با پیش‌بینی نقلی (CLA): بلوک Look-ahead نقلی‌ها را موازی می‌سازد" width="520"><br>
+<sub>جمع‌کنندهٔ ۴ بیتی با پیش‌بینی نقلی (CLA): بلوک Look-ahead نقلی‌ها را موازی می‌سازد</sub>
+
+</div>
+
 
 ```
 Generate:  Gi = Ai · Bi     (خودش carry می‌سازد)
@@ -138,6 +170,14 @@ A < B :  A′ · B
 ```
 
 ### ۵) دیکدر (Decoder): «n ورودی → ۲ⁿ خروجی، فقط یکی فعال»
+
+<div align="center">
+
+<img src="../../assets/decoder.svg" alt="نمای کلی دیکدر: ورودی‌های x، خروجی‌های y و ورودی فعال‌ساز E" width="240"><br>
+<sub>نمای کلی دیکدر: ورودی‌های x، خروجی‌های y و ورودی فعال‌ساز E</sub>
+
+</div>
+
 
 **۲ به ۴ با Enable:**
 
@@ -191,6 +231,14 @@ V  = D3 + D2 + D1 + D0
 ```
 
 ### ۷) مالتی‌پلکسر (MUX): «انتخاب‌گر»
+
+<div align="center">
+
+<img src="../../assets/mux-4-to-1.svg" alt="مالتی‌پلکسر ۴ به ۱: ورودی‌های انتخاب (S) تعیین می‌کنند کدام ورودی به خروجی Z برسد" width="280"><br>
+<sub>مالتی‌پلکسر ۴ به ۱: ورودی‌های انتخاب (S) تعیین می‌کنند کدام ورودی به خروجی Z برسد</sub>
+
+</div>
+
 
 n خط انتخاب → ۲ⁿ ورودی داده → **یک** خروجی.
 

@@ -26,6 +26,14 @@
 
 ## ۲) جبر بول
 
+<div align="center">
+
+<img src="../../assets/logic-gates-overview.png" alt="نمادهای استاندارد گیت‌های منطقی (ANSI، IEC و DIN) — یک نگاه به همهٔ آجرهای ساخت مدار دیجیتال" width="760"><br>
+<sub>نمادهای استاندارد گیت‌های منطقی (ANSI، IEC و DIN) — یک نگاه به همهٔ آجرهای ساخت مدار دیجیتال</sub>
+
+</div>
+
+
 ```
 X + 0 = X         X · 1 = X          X + 1 = 1        X · 0 = 0
 X + X = X         X · X = X          X + X′ = 1       X · X′ = 0

@@ -23,6 +23,31 @@ flowchart LR
     M --> N[14 تمرین]
 ```
 
+## 🖼️ نمای تصویری درس‌ها
+
+<table>
+<tr>
+<td align="center" valign="bottom" width="25%"><a href="./01-number-systems.md"><img src="../../assets/ones-vs-twos-complement.svg" height="130" alt="۰۱ · اعداد"></a><br><sub><b>۰۱ · اعداد</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./02-codes.md"><img src="../../assets/hamming-7-4.svg" height="130" alt="۰۲ · کدها"></a><br><sub><b>۰۲ · کدها</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./03-boolean-algebra.md"><img src="../../assets/logic-gates-overview.png" height="130" alt="۰۳ · جبر بول"></a><br><sub><b>۰۳ · جبر بول</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./04-karnaugh-map.md"><img src="../../assets/kmap-5var-groups.jpg" height="130" alt="۰۴ · کارنو"></a><br><sub><b>۰۴ · کارنو</b></sub></td>
+</tr>
+<tr>
+<td align="center" valign="bottom" width="25%"><a href="./05-prime-implicants.md"><img src="../../assets/kmap-4var-groups.png" height="130" alt="۰۵ · PI و EPI"></a><br><sub><b>۰۵ · PI و EPI</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./06-combinational-circuits.md"><img src="../../assets/full-adder.svg" height="130" alt="۰۶ · ترکیبی"></a><br><sub><b>۰۶ · ترکیبی</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./07-hazards-timing.md"><img src="../../assets/full-adder-propagation-delay.svg" height="130" alt="۰۷ · هازارد"></a><br><sub><b>۰۷ · هازارد</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./08-latches-flipflops.md"><img src="../../assets/d-flip-flop-edge-triggered.svg" height="130" alt="۰۸ · فلیپ‌فلاپ"></a><br><sub><b>۰۸ · فلیپ‌فلاپ</b></sub></td>
+</tr>
+<tr>
+<td align="center" valign="bottom" width="25%"><a href="./09-sequential-analysis.md"><img src="../../assets/moore-machine.svg" height="130" alt="۰۹ · تحلیل ترتیبی"></a><br><sub><b>۰۹ · تحلیل ترتیبی</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./10-sequential-design.md"><img src="../../assets/mealy-machine.svg" height="130" alt="۱۰ · طراحی ترتیبی"></a><br><sub><b>۱۰ · طراحی ترتیبی</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./11-state-reduction.md"><img src="../../assets/turnstile-fsm.svg" height="130" alt="۱۱ · کاهش حالات"></a><br><sub><b>۱۱ · کاهش حالات</b></sub></td>
+<td align="center" valign="bottom" width="25%"><a href="./12-registers-counters.md"><img src="../../assets/ripple-counter.svg" height="130" alt="۱۲ · ثبات و شمارنده"></a><br><sub><b>۱۲ · ثبات و شمارنده</b></sub></td>
+</tr>
+</table>
+
+<sub>روی هر تصویر بزن تا مستقیم وارد همان درس شوی.</sub>
+
 ## 📖 درس‌ها
 
 ### 🟦 بخش ۱ · سیستم‌های عددی و کدها
